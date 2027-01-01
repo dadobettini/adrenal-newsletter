@@ -16,5 +16,11 @@
   "type": "monthly",
   "label": "November 2026",
   "date": "2026-11-30"
+ },
+ {
+  "id": "2026-12",
+  "type": "monthly",
+  "label": "December 2026",
+  "date": "2026-12-31"
  }
 ]
